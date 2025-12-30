@@ -1,0 +1,4 @@
+com\SpringBootJSon\SpringBootJSon\App.class
+model\User.class
+controller\AnnotationController.class
+model\UserRequest.class
